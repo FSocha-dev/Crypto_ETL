@@ -1,16 +1,5 @@
-version: '3.8'
 
 services:
-  redis:
-    image: redis:8.2.2
-    container_name: redis_8.2.2
-    command: ["redis-server","--appendonly","yes","--save","60","1000"]
-    volumes:
-      - redis_data:/data
-    ports:
-      - "6379:6379"
-    restart: unless-stopped
-
   postgres:
     image: postgres:17.2
     container_name: postgres_17.2
@@ -92,4 +81,3 @@ volumes:
   postgres_data:
   prometheus_data:
   grafana_data:
-  redis_data:

@@ -17,3 +17,7 @@ SELECT price
    AND fetched_at <= %s
 ORDER BY fetched_at DESC
 LIMIT 1;
+
+
+
+
